@@ -18,5 +18,5 @@ Font styles, app colors and button states are located here:
 Assets are 1x .SVG files, or pngs if applicable (exported at 1x, 2x, and 3x)
 Assets are located here: [Assets](https://drive.google.com/drive/u/0/folders/0B6fItsnXI11FOFl5dUpwZmRaX2M)
 
-## redlines
+## Redlines
 There are redlines, font sizes and spacing specs located here:[Redlines and Measurements](https://drive.google.com/drive/u/0/folders/0B6fItsnXI11FMjlnRUxRd1JScms)
