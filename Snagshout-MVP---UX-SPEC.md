@@ -1,4 +1,3 @@
-Snagshout App - MVP 
 
 ## Flows
 * [App Overview](https://drive.google.com/drive/u/0/folders/0B6fItsnXI11FV1M2S3hYUFpFU2s)
